@@ -1,0 +1,178 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box
+}
+
+body {
+    height: 100%;
+    width: 100%;
+    background-color: gray;
+}
+
+.header {
+    background-image: url(./img/photo_2026-11-14_15-44-25.jpg);
+    height: 100vh;
+    background-position: center;
+    background-size: cover;
+}
+
+.header__container {
+    max-width: 1160px;
+    padding: 0 20px 0 20px;
+    margin: 0 auto;
+}
+
+.header__nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__links {
+    display: flex;
+    gap:10px;
+}
+
+.header__links li {
+    list-style: none;
+}
+
+
+
+.header__links a {
+    text-decoration: none;
+    color: #fff;
+    background-color: #ffffff5b;
+    padding: 10px 12px;
+    border-radius: 50px;
+    border: 1px solid #fff;
+}
+
+ /* //Header__bottom */
+.header__bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 70px;
+}
+
+.header__bottom{
+    display: flex;
+}
+
+.header__title span {
+    color: #fff;
+    font-size: 56px;
+    max-width: 60%;
+}
+
+.header__title span {
+    color: green;
+}
+
+.header__title {
+    color: #fff;
+    background-color: #22f50698;
+    padding: 15px 30px;
+    border-radius: 50px;
+    border: 1px solid #fff;
+}
+
+.main {
+
+    max-width: 100%;
+    width: 100%;
+}
+
+.first-page {
+}
+.first-page__container {
+max-width: 1160px;
+padding: 0 20px;
+padding-top: 125px;
+margin: 0 auto;
+
+display: flex;
+justify-content: space-between;
+
+}
+
+.first-page__img {
+max-width: 440px;
+    max-height: 680px;
+}
+
+.first-page__text {
+    max-width: 430px;
+}
+
+.first-page__text h2 {
+    font-weight: 700;
+font-style: Bold;
+font-size: 40px;
+line-height: 50px;
+letter-spacing: 0%;
+color: #182687;
+}
+
+.first-page__paraghraf {
+    margin-top: 42px;
+display: flex;
+flex-direction: column;
+gap: 25px;
+}
+
+.first-page__paraghraf p{
+font-weight: 500;
+font-style: Medium;
+font-size: 20px;
+line-height:30px ;
+letter-spacing: 0%;
+}
+
+
+.first-page__btn {
+margin-top: 65px;
+
+font-weight: 400;
+font-style: Regular;
+font-size: 24px;
+line-height: 50px;
+letter-spacing: 0%;
+color: #fff;
+border-color: #67DF8DB2;
+
+padding: 10px 135px;
+border-radius: 50px;
+}
+
+/* footer  */
+
+
+.footer {
+background-color:#464646;
+}
+.footer__container {
+display: flex;
+justify-content: space-between;
+
+}
+.footer__text {
+font-size: 30px;
+max-width: 300px;
+
+    color: #fff;
+}
+.footer__logos p {
+color: #fff;
+}
+
+
+
+
+
+
+
+
+
